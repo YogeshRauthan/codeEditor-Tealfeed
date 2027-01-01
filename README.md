@@ -1,8 +1,8 @@
-A simple code editor made in react.
+A simple code editor made in React with Vite.
 <br>
-Used text-area elemnt and prismjs library for syntax highlighting.
+Used a textarea element and prism-react-renderer for syntax highlighting.
 <br>
-App.js, CodeEditor.js and ap.css are the main files to review the code.
+App.jsx, CodeEditor.jsx and App.css are the main files to review the code.
 <br>
 Functionality added:
 <br>
